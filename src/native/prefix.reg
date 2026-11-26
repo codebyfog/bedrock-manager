@@ -1,0 +1,26 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion\OEM]
+"ConsoleMode"=dword:00000008
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\GamingServices]
+"IgnoreVersionMismatch"=dword:00000001
+
+[HKEY_LOCAL_MACHINE\Software\Microsoft\GameInput]
+"RedistDir"="C:\\Program Files\\Microsoft GameInput\\x64"
+
+[HKEY_LOCAL_MACHINE\Software\Wow6432Node\Microsoft\GameInput]
+"RedistDir"="C:\\Program Files\\Microsoft GameInput\\x64"
+
+[HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\GameInputRedistService]
+"ImagePath"="C:\\Program Files\\Microsoft GameInput\\x64\\GameInputRedistService.exe"
+"ObjectName"="LocalSystem"
+"DisplayName"="GameInput Redist Service"
+"ErrorControl"=dword:00000000
+"Start"=dword:00000003
+"Type"=dword:00000010
+
+[HKEY_CURRENT_USER\Environment]
+"MICROSOFT_WINDOWSAPPRUNTIME_BOOTSTRAP_INITIALIZE_SHOWUI"="0"
+"MICROSOFT_WINDOWSAPPRUNTIME_BOOTSTRAP_INITIALIZE_FAILFAST"="0"
+"MICROSOFT_WINDOWSAPPRUNTIME_DEPLOYMENT_INITIALIZE_ONERRORSHOWUI"="0"

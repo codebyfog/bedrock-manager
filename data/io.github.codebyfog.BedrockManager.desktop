@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Bedrock Manager
+Comment=Install and play Minecraft Bedrock for Windows
+Exec=bedrock-manager
+Icon=io.github.codebyfog.BedrockManager
+Terminal=false
+Categories=Game;
+Keywords=Minecraft;Bedrock;Xbox;
+StartupNotify=true

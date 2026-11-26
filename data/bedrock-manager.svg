@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Bedrock Manager</title>
+  <desc>A moss-covered stone gateway with an amber opening and two steps.</desc>
+  <defs>
+    <linearGradient id="stone" x2=".2" y2="1"><stop stop-color="#687785"/><stop offset="1" stop-color="#384555"/></linearGradient>
+    <linearGradient id="moss" x2=".8" y2="1"><stop stop-color="#c5f487"/><stop offset=".52" stop-color="#8ad582"/><stop offset="1" stop-color="#56b58b"/></linearGradient>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#ffac55"/><stop offset=".65" stop-color="#ffe4a0"/><stop offset="1" stop-color="#fff2c6"/></linearGradient>
+  </defs>
+  <g id="foundation">
+    <path fill="#273340" d="M9 99 26 84h76l17 8v12l-17 11H14q-5 0-5-5z"/>
+    <path fill="#627484" d="m9 99 18-15h75l17 8-17 12H14q-5 0-5-5z"/>
+    <path fill="#445464" d="M9 99q0 3 5 3h88v13H14q-5 0-5-5z"/>
+  </g>
+  <g id="gateway">
+    <path fill="#2d3846" d="m19 31 16-14h70q5 0 5 5v66L94 101H23q-4 0-4-4z"/>
+    <path fill="url(#stone)" d="M19 31h77v66q0 4-4 4H23q-4 0-4-4z"/>
+    <path fill="#303747" d="M40 100V61h8V51h23v10h8v39z"/>
+    <path fill="url(#light)" d="M47 99V65h8v-9h16v9h8v34z"/>
+    <path fill="#b98e6c" d="m40 61 7 4v34h-7zm8-10 7 5v9l-7-4z"/>
+    <path fill="#536271" d="M19 65h13v3H19zm63 12h14v3H82z"/>
+    <path fill="#374454" d="M25 84h15v3H25z"/>
+  </g>
+  <g id="canopy">
+    <path fill="#25765e" d="m16 31 18-16h73q5 0 5 5v16L96 48l-80-4z"/>
+    <path fill="#4b9465" d="M16 31h81v16H83v-5H70v4H55v-6H37v7H24v-5h-8z"/>
+    <path fill="url(#moss)" d="M16 31 33 16q2-2 6-2h67q4 0 6 3L97 32H19q-3 0-3-1z"/>
+    <path fill="#def6ac" d="m16 31 17-15q2-2 6-2h36l-35 2q-3 0-5 2z"/>
+    <path fill="#76bd78" d="m70 24 5-4h15l-5 4z"/>
+  </g>
+  <g id="steps">
+    <path fill="#e4ccab" d="m47 94 32 0-8 7H39z"/>
+    <path fill="#9b8b80" d="M39 101h32v5H39z"/>
+    <path fill="#c4b9a7" d="M39 106h32l-8 7H31z"/>
+    <path fill="#817d7b" d="M31 113h32v5H31z"/>
+    <path fill="#555866" d="m63 113 8-7v5l-8 7z"/>
+  </g>
+</svg>
